@@ -4,7 +4,7 @@ This document explains how to operate, recover, and redeploy the **SCW** (Sandbo
 - **API** (FastAPI)
 - **UI** (Next.js)
 - **Worker** (queue processor; Redis-backed)
-- **Edge/site providers** (Cloudflare, Netlify, Vercel)
+- **Edge/site providers** (Cloudflare, Vercel)
 - The **Admin Token** lifecycle (bootstrap → normal ops → recovery)
 - The **One-Click Reset & Redeploy** flow
 
